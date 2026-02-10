@@ -1,0 +1,94 @@
+#root {
+  
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #f99203aa);
+  height: fi;
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+:root {
+  --bg-color: #ffffff;
+  --text-color: #111827;
+  --appbar-bg: #1976d2;
+  --accent-color: #000000;
+  --searchbar-color: #0b0b0b;
+  --card-scrollbar-bg: #000000;
+  --searchicon-color: rgb(6, 6, 6);
+}
+
+:root.dark {
+  --bg-color: #0b0b0b;
+  --text-color: #e6e6e6;
+  --appbar-bg: #121212;
+  --accent-color: #ff4d4d;
+  --searchbar-color: #f4f0f0;
+  --card-scrollbar-bg: #ffffff;
+  --searchicon-color: rgb(251, 251, 251);
+}
+
+html, body, #root {
+  background: var(--bg-color);
+  color: var(--text-color);
+  transition: background 200ms ease, color 200ms ease;
+}
+
+/* Footer disclaimer */
+.app-footer {
+  max-width: 110rem;
+  background-color: #4f4e4e;
+  padding: 0.75rem 1rem;
+  text-align: center;
+  font-size: 0.85rem;
+  color: var(--text-color);
+  border-top: 1px solid rgba(0,0,0,0.06);
+  margin-top: 1.5rem;
+}
+
+:root.dark .app-footer {
+  border-top: 1px solid rgba(16, 15, 15, 0.06);
+}
+
+/* Card slider scrollbar: black in light mode, white in dark mode */
+.card-slider {
+  scrollbar-color: var(--card-scrollbar-bg) transparent;
+  scrollbar-width: thin;
+}
+
+.card-slider::-webkit-scrollbar {
+  height: 10px;
+}
+.card-slider::-webkit-scrollbar-track {
+  background: transparent;
+}
+.card-slider::-webkit-scrollbar-thumb {
+  background-color: var(--card-scrollbar-bg);
+  border-radius: 999px;
+}
