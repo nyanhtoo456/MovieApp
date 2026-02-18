@@ -26,7 +26,7 @@ export default function SearchBar() {
                     placeholder="Search movie"
                     value={query}
                     onChange={e => setQuery(e.target.value)}
-                    sx={{flexGrow: 1,borderRadius: "30px",
+                    sx={{flexGrow: 1,borderRadius: "30px",color: "var(--text-color)",
                         "& fieldset":{
                             borderColor: "var(--searchbar-color)"
                         },
